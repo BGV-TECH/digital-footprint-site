@@ -1,0 +1,23 @@
+name: redeploy
+"on": workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify index.html
+        run: |
+          curl -fL -o /tmp/index.html "https://drive.google.com/uc?export=download&id=17_ULyJUhnRiSdA7I7fRGJdMk9hMiJkbX"
+          size=$(stat -c%s /tmp/index.html)
+          echo "Downloaded size: $size bytes"
+          test "$size" = "87916"
+          cp /tmp/index.html index.html
+      - name: Commit index.html
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Redeploy updated landing page"
+          git push
