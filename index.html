@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Footprint for Business — Free Revenue Leak Report for Texas Service Companies</title>
+<meta name="description" content="We audit the digital footprint of Texas service companies — Google listing, reviews, online booking, missed-call text-back — and show exactly where jobs leak away. Start with a free Revenue Leak Report: your score out of 300 and your top 3 revenue leaks.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://digitalfootprintforbusiness.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Digital Footprint for Business — Free Revenue Leak Report">
+<meta property="og:description" content="Most service companies don't have a lead problem. They have a leak problem. Get your free Revenue Leak Report: score out of 300, top 3 revenue leaks, math shown.">
+<meta property="og:url" content="https://digitalfootprintforbusiness.com/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Digital Footprint for Business","url":"https://digitalfootprintforbusiness.com/","email":"hello@digitalfootprintforbusiness.com","telephone":"+1-682-888-5740","areaServed":{"@type":"State","name":"Texas"},"description":"Digital footprint audits for owner-operated Texas service companies: Google listing, reviews, website, online booking, and missed-call text-back."}
+</script>
+<style>
+/* 2026 agency standard (verified 2026-12-06): WHITE/off-white base,
+   navy/steel text, ONE deep-orange accent, green only "job saved".
+   Dark navy = section colour (hero band, simulator phone, footer).
+   Light glass: 65-85% white tint, steel border, soft shadow.
+   No external requests. */
+:root{
+  --navy:#0b1f3a; --charcoal:#12283f; --steel:#334155; --steel-dim:#52657c;
+  --ink:#0b1f3a; --accent:#c2410c; --accent-hover:#9a3412;
+  --green:#166534; --green-dark:#14532d; --rose:#b42318;
+  --slate-light:#e8eef5; --paper:#f8fafc;
+  --glass:rgba(255,255,255,.78); --glass-strong:rgba(255,255,255,.94);
+  --border:rgba(100,116,139,.30); --radius:18px;
+  --shadow:0 14px 34px rgba(11,31,58,.10);
+  --tap:52px; /* big tap targets for work gloves / phones */
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:
+    radial-gradient(820px 460px at 88% -6%,rgba(194,65,12,.06),transparent 60%),
+    radial-gradient(900px 560px at 8% -10%,rgba(11,31,58,.07),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--paper) 100%);
+  min-height:100vh;padding-bottom:76px}
+a{color:var(--accent-hover);text-decoration-color:rgba(194,65,12,.55);text-underline-offset:3px}
+a:hover{color:var(--navy)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:12px 18px;z-index:80;font-weight:700}
+.skip:focus{left:12px;top:12px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.glass{background:var(--glass);border:1px solid var(--border);border-radius:var(--radius);
+  -webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);
+  box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.85)}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.86);border-bottom:1px solid var(--border);
+  -webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:1.02rem;color:var(--ink);text-decoration:none}
+.brand span{color:var(--accent)}
+nav{display:none;gap:22px}
+nav a{color:var(--steel);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 2px}
+nav a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);
+  background:var(--accent);color:#fff;text-decoration:none;font-weight:800;
+  padding:14px 24px;border-radius:999px;border:1px solid rgba(154,52,18,.35);cursor:pointer;
+  font-size:1.02rem;text-align:center;box-shadow:0 8px 20px rgba(194,65,12,.22);
+  transition:transform .15s ease,background .15s ease}
+.btn:hover{background:var(--accent-hover);transform:translateY(-1px)}
+.btn.small{min-height:46px;padding:10px 18px;font-size:.94rem}
+.btn.ghost{background:rgba(255,255,255,.85);color:var(--navy);border:1.5px solid rgba(100,116,139,.45);box-shadow:none}
+.btn.ghost:hover{background:#fff;border-color:var(--navy)}
+.btn[disabled]{opacity:.55;cursor:wait;transform:none}
+section{padding:60px 0}
+.hero{padding:64px 0 52px}
+.hero-card{padding:clamp(28px,5vw,56px);border-top:3px solid var(--accent)}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:800;color:var(--steel-dim);margin:0 0 14px}
+h1{font-size:2.15rem;line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+h2{font-size:1.65rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 12px}
+h3{font-size:1.12rem;margin:0 0 8px}
+.lead{font-size:1.12rem;color:var(--steel);max-width:44rem;margin:0 0 24px}
+.lead strong{color:var(--ink)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.micro{font-size:.94rem;color:var(--steel-dim);margin-top:15px}
+.sub{color:var(--steel);max-width:46rem;margin:0 0 28px}
+.note{font-size:.95rem;color:var(--steel);margin-top:18px;max-width:48rem}
+/* Trade selector */
+.trades{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;padding:0;list-style:none}
+.trades button{min-height:var(--tap);padding:12px 20px;border-radius:999px;cursor:pointer;
+  font:inherit;font-weight:700;font-size:1rem;color:var(--ink);
+  background:rgba(255,255,255,.85);border:2px solid var(--border);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.trades button:hover{border-color:var(--navy)}
+.trades button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.leak-example{border-left:3px solid var(--accent);background:rgba(255,255,255,.9);padding:16px 20px;margin:0 0 24px;border-radius:0 var(--radius) var(--radius) 0}
+.leak-example p{margin:0;color:var(--steel)}
+.leak-example strong{color:var(--ink)}
+.stats{display:grid;gap:14px}
+.stat{padding:24px}
+.stat .num{font-size:2.5rem;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.stat p{margin:10px 0 0;color:var(--steel)}
+.stat p strong{color:var(--ink)}
+.conviction{padding:clamp(26px,4vw,40px);border-color:rgba(180,35,24,.30)}
+.conviction .big{font-size:1.6rem;font-weight:800;letter-spacing:-.02em;color:var(--rose);margin:0 0 10px;line-height:1.25}
+.conviction p{margin:0 0 11px;max-width:46rem;color:var(--steel)}
+.conviction p strong{color:var(--ink)}
+.grid{display:grid;gap:14px}
+.card{padding:24px}.card p{margin:0;color:var(--steel)}
+.step .n{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;
+  background:var(--navy);color:#fff;font-weight:800;margin-bottom:12px}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.checks li{padding:19px 21px}
+.checks strong{display:block;margin-bottom:4px;color:var(--ink)}
+.checks span{color:var(--steel)}
+/* Simulator */
+.sim{display:grid;gap:22px;margin-top:26px;align-items:center}
+.phone{width:min(310px,100%);margin:0 auto;background:linear-gradient(170deg,#12283f,#0b1f3a);color:#f4f7fa;border:1px solid rgba(255,255,255,.26);
+  border-radius:34px;padding:16px 16px 20px;box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.18)}
+.phone .notch{width:96px;height:5px;border-radius:99px;background:rgba(255,255,255,.28);margin:0 auto 16px}
+.phone .who{text-align:center;color:#a3b4c6;font-size:.86rem;margin:0}
+.phone .caller{text-align:center;font-weight:800;font-size:1.14rem;margin:2px 0 4px}
+.phone .state{text-align:center;color:#c2cfdd;font-size:.94rem;min-height:1.4em;margin:0 0 14px}
+.bubble{max-width:88%;padding:12px 15px;border-radius:18px;font-size:.95rem;line-height:1.42;margin:0 0 10px;
+  opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease}
+.bubble.show{opacity:1;transform:none}
+.bubble.in{background:rgba(255,255,255,.14);border:1px solid var(--border);border-bottom-left-radius:5px}
+.bubble.out{background:var(--green-dark);color:#fff;margin-left:auto;border-bottom-right-radius:5px}
+.saved{display:none;text-align:center;font-weight:800;color:#7ee2ae;margin:12px 0 0;font-size:1.05rem}
+.saved.show{display:block}
+.sim-controls{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.ringing{animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+/* Tools */
+.tool{padding:clamp(22px,4vw,34px)}
+.calc-grid{display:grid;gap:20px}
+.slider-row label{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+.slider-row output{color:var(--ink);font-weight:800;font-size:1.15rem}
+input[type=range]{width:100%;accent-color:var(--accent);height:44px;cursor:pointer}
+.out-grid{display:grid;gap:12px;margin-top:20px}
+.out{background:rgba(241,245,249,.9);border:1px solid var(--border);border-radius:14px;padding:18px}
+.out .v{font-size:1.85rem;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.out .k{color:var(--steel-dim);font-size:.88rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.formula{font-size:.94rem;color:var(--steel-dim);margin-top:14px}
+.dial-wrap{display:grid;gap:20px;align-items:center}
+.dial-box{text-align:center}
+.dial-num{font-size:2.5rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.dial-cap{color:var(--steel-dim);font-size:.92rem}
+label{font-weight:600;font-size:.96rem;display:block}
+input,select,textarea{width:100%;margin-top:6px;padding:14px;border:1px solid var(--border);min-height:var(--tap);
+  border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+select option{color:#0b1f3a}
+input::placeholder{color:#64748b}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--navy)}
+[aria-invalid="true"]{border-color:var(--rose)!important}
+.err{display:none;color:var(--rose);font-size:.9rem;margin-top:5px;font-weight:600}
+.err.show{display:block}
+/* Before / after */
+.ba-toggle{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+.ba-toggle button{min-height:var(--tap);padding:12px 22px;border-radius:999px;cursor:pointer;font:inherit;
+  font-weight:800;color:var(--ink);background:rgba(255,255,255,.85);border:2px solid var(--border)}
+.ba-toggle button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ba-panel{padding:24px}
+.ba-panel ul{margin:0;padding-left:22px;color:var(--steel);display:grid;gap:9px}
+.ba-panel strong{color:var(--ink)}
+/* Self-test checklist */
+.selftest{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.selftest label{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;cursor:pointer;font-size:1.02rem}
+.selftest input{width:28px;height:28px;min-height:28px;margin:2px 0 0;flex:none;accent-color:#166534}
+.selftest span{color:var(--steel)}
+.selftest strong{color:var(--ink);display:block}
+.selftest-result{margin-top:16px;font-weight:700;color:var(--ink);min-height:1.5em}
+/* FAQ */
+.faq-item{margin-top:12px;overflow:hidden}
+.faq-item:first-of-type{margin-top:0}
+.faq-btn{width:100%;background:none;border:0;color:var(--ink);font:inherit;font-weight:700;text-align:left;
+  padding:20px 21px;min-height:var(--tap);cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-btn .chev{transition:transform .25s ease;color:var(--steel-dim);font-weight:800;flex:none;font-size:1.3rem}
+.faq-btn[aria-expanded="true"] .chev{transform:rotate(45deg)}
+.faq-panel{padding:0 21px;max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-panel p{color:var(--steel);margin:0 0 19px}
+.form-grid{display:grid;gap:14px}
+.success{display:none;padding:22px;border-color:rgba(22,101,52,.5)}
+.success.show{display:block}
+.success p{color:var(--steel);margin:0}
+.contact-card{padding:28px}.contact-card p{color:var(--steel)}
+footer{border-top:1px solid rgba(255,255,255,.14);padding:36px 0 46px;color:#a3b4c6;font-size:.93rem;
+  background:linear-gradient(180deg,#12283f,#0b1f3a)}
+footer a{color:#dbe4ee}footer strong{color:#fff}
+.foot{display:grid;gap:18px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@supports(animation-timeline:view()){
+  .reveal{animation:rise .7s ease both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+}
+/* Sticky mobile CTA */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:45;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.92);border-top:1px solid var(--border);box-shadow:0 -8px 24px rgba(11,31,58,.10);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.sticky-cta .btn{width:100%;padding:12px 10px}
+/* Assistant widget */
+.assistant-fab{position:fixed;right:16px;bottom:92px;z-index:46;min-height:56px;padding:14px 22px;border-radius:999px;
+  background:var(--navy);color:#fff;font:inherit;font-weight:800;font-size:1rem;cursor:pointer;
+  border:1px solid rgba(11,31,58,.4);box-shadow:0 12px 30px rgba(11,31,58,.28)}
+body.assistant-open{overflow:hidden}
+body.assistant-open .assistant-fab,body.assistant-open .sticky-cta{visibility:hidden;pointer-events:none}
+.assistant-panel{position:fixed;left:10px;right:10px;z-index:47;width:auto;
+  bottom:calc(10px + env(safe-area-inset-bottom) + var(--kb,0px));
+  height:min(640px,calc(100vh - 20px));height:min(640px,calc(var(--avh,100dvh) - 20px));
+  max-height:calc(100vh - 20px);max-height:calc(var(--avh,100dvh) - 20px);
+  display:none;flex-direction:column;overflow:hidden;
+  background:var(--glass-strong);border:1px solid var(--border);border-radius:20px;
+  -webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%);box-shadow:var(--shadow)}
+.assistant-panel.open{display:flex}
+.assistant-head{flex:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;
+  border-bottom:1px solid var(--border)}
+.assistant-head strong{display:block}
+.assistant-head small{color:var(--steel-dim)}
+.assistant-head{border-top:3px solid var(--navy)}
+.assistant-close{background:none;border:0;color:var(--ink);font-size:1.5rem;cursor:pointer;min-width:48px;min-height:48px}
+.assistant-log{flex:1 1 auto;min-height:0;padding:16px;overflow-y:auto;overflow-x:hidden;
+  display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth;
+  -webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;
+  scrollbar-width:thin;scrollbar-color:rgba(100,116,139,.55) transparent}
+.assistant-log::-webkit-scrollbar{width:6px}
+.assistant-log::-webkit-scrollbar-thumb{background:rgba(100,116,139,.55);border-radius:999px}
+.assistant-log::-webkit-scrollbar-track{background:transparent}
+.msg,.typing,.chat-calc{flex:none}
+.new-msg-pill{position:absolute;left:50%;transform:translateX(-50%);bottom:148px;z-index:2;
+  min-height:44px;padding:10px 18px;border-radius:999px;cursor:pointer;font:inherit;font-weight:800;
+  font-size:.92rem;color:#fff;background:var(--navy);border:1px solid rgba(11,31,58,.4);
+  box-shadow:0 10px 24px rgba(11,31,58,.30)}
+.new-msg-pill[hidden]{display:none}
+.msg{max-width:88%;padding:12px 15px;border-radius:16px;line-height:1.45;font-size:.96rem}
+.msg.bot{background:#eef2f7;border:1px solid var(--border);border-bottom-left-radius:5px;align-self:flex-start}
+.msg.user{background:var(--navy);color:#fff;font-weight:600;border-bottom-right-radius:5px;align-self:flex-end}
+.msg a{color:var(--accent-hover)}
+.msg.user a{color:#ffd9c2}
+.typing{align-self:flex-start;color:var(--steel-dim);font-size:.92rem;padding:4px 8px}
+.chips{flex:none;display:flex;flex-wrap:nowrap;gap:8px;padding:10px 16px 12px;overflow-x:auto;overflow-y:hidden;
+  -webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-x;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;white-space:nowrap;min-height:44px;padding:10px 15px;border-radius:999px;cursor:pointer;font:inherit;font-size:.92rem;
+  font-weight:700;color:var(--navy);background:#fff;border:1.5px solid var(--border)}
+.chips button:hover{border-color:var(--navy)}
+.chat-calc{align-self:stretch;background:rgba(248,250,252,.95);border:1px solid var(--border);
+  border-radius:16px;padding:16px 16px 14px}
+.chat-calc h4{margin:0 0 4px;font-size:1rem}
+.chat-calc .cc-sub{color:var(--steel);font-size:.92rem;margin:0 0 12px}
+.chat-calc .slider-row{margin:0 0 6px}
+.chat-calc .slider-row label{font-size:.94rem}
+.chat-calc input[type=range]{height:48px;margin:0}
+.cc-out{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cc-out .out{padding:12px 14px}
+.cc-out .v{font-size:1.35rem}
+.cc-formula{color:var(--steel-dim);font-size:.86rem;margin:10px 0 12px}
+.chat-calc .btn{width:100%}
+.assistant-form{flex:none;display:flex;gap:10px;padding:12px 16px calc(14px + env(safe-area-inset-bottom));
+  border-top:1px solid var(--border);background:rgba(255,255,255,.65)}
+.assistant-form input{margin:0;flex:1;min-width:0;font-size:16px}
+.assistant-form button{flex:none}
+@container (min-width:560px){.stats{grid-template-columns:repeat(3,1fr)}}
+.stats-wrap{container-type:inline-size}
+@media(min-width:760px){
+  nav{display:flex}h1{font-size:3rem}h2{font-size:2.05rem}section{padding:84px 0}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .grid.cols3{grid-template-columns:repeat(3,1fr)}
+  .grid.cols2{grid-template-columns:repeat(2,1fr)}
+  .checks{grid-template-columns:repeat(2,1fr)}
+  .form-grid{grid-template-columns:1fr 1fr}
+  .form-grid .full{grid-column:1/-1}
+  .foot{grid-template-columns:2fr 1fr 1fr}
+  .sim{grid-template-columns:1fr 330px}
+  .calc-grid{grid-template-columns:repeat(3,1fr)}
+  .out-grid{grid-template-columns:1fr 1fr}
+  .dial-wrap{grid-template-columns:300px 1fr}
+  .sticky-cta{display:none}
+  body{padding-bottom:0}
+  .assistant-fab{bottom:22px}
+  .assistant-panel{left:auto;right:16px;width:min(390px,calc(100vw - 32px));
+    bottom:calc(22px + var(--kb,0px));
+    height:min(640px,calc(100vh - 44px));height:min(640px,calc(var(--avh,100dvh) - 44px));
+    max-height:calc(100vh - 44px);max-height:calc(var(--avh,100dvh) - 44px)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  .reveal{opacity:1;transform:none;animation:none}
+  .assistant-log{scroll-behavior:auto}
+}
+@media(prefers-reduced-transparency:reduce){
+  .glass,header,.btn.ghost,.assistant-panel{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+  footer,.hero{background:#0b1f3a}
+  .hero .glass{background:#12283f}
+  body{background:#f8fafc}
+}
+
+/* White base: alternating white / off-white sections, navy hero band */
+main section:nth-of-type(even){background:rgba(255,255,255,.55)}
+.hero{background:radial-gradient(760px 420px at 85% -10%,rgba(194,65,12,.20),transparent 60%),
+  linear-gradient(165deg,#12283f 0%,var(--navy) 70%);color:#f4f7fa}
+.hero .glass{background:rgba(18,40,63,.55);border-color:rgba(190,208,226,.22);
+  box-shadow:0 18px 44px rgba(2,8,18,.35),inset 0 1px 0 rgba(255,255,255,.12)}
+.hero h1{color:#fff}.hero .lead{color:#c2cfdd}.hero .lead strong{color:#fff}
+.hero .eyebrow{color:#a3b4c6}.hero .micro{color:#a3b4c6}
+.hero .trades button{background:rgba(255,255,255,.08);color:#f4f7fa;border-color:rgba(190,208,226,.30)}
+.hero .trades button:hover{border-color:#c2cfdd}
+.hero .trades button[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff}
+.hero .leak-example{background:rgba(255,255,255,.07)}
+.hero .leak-example p{color:#c2cfdd}.hero .leak-example strong{color:#fff}
+.hero .btn.ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(190,208,226,.40)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.16);border-color:#fff}
+.hero :focus-visible{outline-color:#fdba74}
+footer :focus-visible{outline-color:#fdba74}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .glass,header,.assistant-panel{background:#fff}
+  .hero .glass{background:#12283f}
+}
+@media print{
+  body{background:#fff;color:#000;padding-bottom:0}
+  header,.sim-controls,.btn,.sticky-cta,.assistant-fab,.assistant-panel,.trades{display:none!important}
+  .glass{box-shadow:none;border:1px solid #999;background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .lead,.sub,.card p,.stat p,.conviction p,.faq-panel p,.hero .lead,.hero .micro{color:#222}
+  .hero,footer{background:#fff!important;color:#000}
+  footer a,footer strong{color:#000}
+  h1,h2,h3,.brand,.stat .num{color:#000}
+  section{padding:24px 0}.reveal{opacity:1;transform:none;animation:none}
+  .faq-panel{max-height:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Digital Footprint <span>for Business</span></a>
+    <nav aria-label="Page sections">
+      <a href="#benchmark">Benchmark</a><a href="#simulator">Simulator</a>
+      <a href="#calculator">Leak calculator</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn small" href="#report">Free Revenue Leak Report</a>
+  </div>
+</header>
+<main id="main"><span id="top"></span>
+
+  <!-- HERO + TRADE SELECTOR -->
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="glass hero-card reveal">
+        <p class="eyebrow">Texas service companies — pick your trade</p>
+        <ul class="trades" id="trade-selector" aria-label="Choose your trade"></ul>
+        <h1 id="hero-h">We help service companies get found, trusted, and booked.</h1>
+        <p class="lead" id="hero-lead">Most companies don't have a lead problem. They have a <strong>leak problem</strong>: calls nobody answers, no text back, a Google listing that loses the search, reviews too thin to win, and no way to book online at 9 p.m. on a Sunday. We check your whole online presence, score it out of 300, and show you exactly where jobs leak away.</p>
+        <div class="glass leak-example" aria-live="polite">
+          <p><strong>The leak we see most:</strong> <span id="leak-example">A customer calls while the crew is out. Nobody answers. No text comes back. They call the next company on Google — and that company gets the job you already earned.</span></p>
+        </div>
+        <div class="cta-row">
+          <a class="btn" href="#report">Get my free Revenue Leak Report</a>
+          <a class="btn ghost" href="tel:+16828885740">Call +1 (682) 888-5740</a>
+        </div>
+        <p class="micro">Free report: your score out of 300, your top 3 revenue leaks, the math shown — in your inbox within 2 business days. No contract. About 15 minutes of your time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENCHMARK -->
+  <section id="benchmark" aria-labelledby="bench-h">
+    <div class="wrap">
+      <h2 id="bench-h">We measured the market first</h2>
+      <p class="sub">Before pitching anyone, we measured 20 owner-operated service companies across Dallas–Fort Worth. Not franchises — companies like yours. Here is the middle of the market:</p>
+      <div class="stats-wrap"><div class="stats">
+        <div class="glass stat reveal"><div class="num"><span data-count="85">85</span></div>
+          <p><strong>85 reviews = the middle company.</strong> Half have more, half have less. A quarter have 20 or fewer — too thin to win when a customer compares you side by side.</p></div>
+        <div class="glass stat reveal"><div class="num"><span data-count="40" data-suffix="%">40%</span></div>
+          <p><strong>4 in 10 have no online booking.</strong> A customer who finds them at 8 p.m. has one option: call and hope someone answers.</p></div>
+        <div class="glass stat reveal"><div class="num"><span data-count="2" data-suffix=" of 20">2 of 20</span></div>
+          <p><strong>Only 2 advertise texting back missed calls.</strong> The other 18 let an unanswered call end the conversation — and hand the job to a competitor.</p></div>
+      </div></div>
+      <p class="note">This is not about the quality of your work. It is about the gap between "customer finds you" and "customer reaches you." Jobs leak out of that gap every week. Your free report shows where your company sits.</p>
+    </div>
+  </section>
+
+  <!-- CONVICTION + SIMULATOR -->
+  <section id="simulator" style="padding-top:0" aria-labelledby="sim-h">
+    <div class="wrap">
+      <div class="glass conviction reveal">
+        <p class="big" id="sim-h">A missed call closes at zero percent.</p>
+        <p>Even if your booking and reviews are already strong, get missed-call text-back. Booking serves the planner. Text-back catches the urgent caller whose call goes unanswered while your crew is out on a job.</p>
+        <p>It does not replace the person answering your phone. It covers what they can't: after hours, weekends, and overflow. The customer gets a text within seconds. The conversation stays alive. The job stays yours to win.</p>
+        <div class="sim">
+          <div>
+            <p><strong>Watch it work for your trade.</strong> Press the button. The call rings out — then the text lands, the customer answers, and the job is saved.</p>
+            <div class="sim-controls">
+              <button class="btn" id="sim-run" type="button">Simulate a missed call</button>
+              <button class="btn ghost" id="sim-replay" type="button" hidden>Replay</button>
+            </div>
+          </div>
+          <div class="phone" role="img" aria-label="Phone simulation: an unanswered call triggers an automatic text back, the customer replies, and the job is saved.">
+            <div class="notch" aria-hidden="true"></div>
+            <p class="who">Incoming call</p>
+            <p class="caller" id="sim-caller">New customer</p>
+            <p class="state" id="sim-state" aria-live="polite">Ready when you are.</p>
+            <div aria-hidden="true">
+              <p class="bubble in" id="sim-b1">Hi, this is your company — sorry we missed your call. What can we help with?</p>
+              <p class="bubble out" id="sim-b2">My AC just quit. Can someone come today?</p>
+              <p class="bubble in" id="sim-b3">We can. A tech can be there this afternoon — what is the address?</p>
+            </div>
+            <p class="saved" id="sim-saved">Job saved — conversation kept.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section id="calculator" aria-labelledby="calc-h">
+    <div class="wrap">
+      <h2 id="calc-h">What is the leak costing you?</h2>
+      <p class="sub">Slide to your numbers. This is an estimate from your inputs — not a promise. Judge it yourself.</p>
+      <div class="glass tool reveal">
+        <div class="calc-grid">
+          <div class="slider-row">
+            <label for="c-missed">Missed calls per week <output id="o-missed" for="c-missed">3</output></label>
+            <input id="c-missed" type="range" min="0" max="30" step="1" value="3">
+          </div>
+          <div class="slider-row">
+            <label for="c-value">Average job value <output id="o-value" for="c-value">$450</output></label>
+            <input id="c-value" type="range" min="50" max="5000" step="25" value="450">
+          </div>
+          <div class="slider-row">
+            <label for="c-close">Jobs you win when you reach the caller <output id="o-close" for="c-close">40%</output></label>
+            <input id="c-close" type="range" min="0" max="100" step="5" value="40">
+          </div>
+        </div>
+        <div class="out-grid" aria-live="polite">
+          <div class="out"><div class="k">Estimated leak / month</div><div class="v" id="c-month">$0</div></div>
+          <div class="out"><div class="k">Estimated leak / year</div><div class="v" id="c-year">$0</div></div>
+        </div>
+        <p class="formula">Math shown: missed calls per week × 4.33 weeks × average job value × win rate. Your free report does this same math with your measured numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE / AFTER -->
+  <section id="beforeafter" aria-labelledby="ba-h">
+    <div class="wrap">
+      <h2 id="ba-h">Before and after the fixes</h2>
+      <p class="sub">Same company. Same crew. Same good work. The difference is what a customer meets online.</p>
+      <div class="ba-toggle" role="group" aria-label="Before or after">
+        <button type="button" id="ba-before-btn" aria-pressed="true">Before — leaking</button>
+        <button type="button" id="ba-after-btn" aria-pressed="false">After — booked</button>
+      </div>
+      <div class="glass ba-panel" id="ba-panel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- SELF-TEST -->
+  <section id="selftest" aria-labelledby="st-h">
+    <div class="wrap">
+      <h2 id="st-h">Test your own company tonight</h2>
+      <p class="sub">Five minutes. No tools. Tick each one you pass — be honest, your customers are.</p>
+      <ul class="selftest">
+        <li><label class="glass"><input type="checkbox" class="st-check"><span><strong>Call your own business line. Let it ring out.</strong>Did you get a text back within a minute? If not, that caller is gone.</span></label></li>
+        <li><label class="glass"><input type="checkbox" class="st-check"><span><strong>Search your trade + your city on Google.</strong>Do you show up in the first results a customer sees?</span></label></li>
+        <li><label class="glass"><input type="checkbox" class="st-check"><span><strong>Compare your reviews to the company beside you.</strong>More reviews? Better rating? Answered recently?</span></label></li>
+        <li><label class="glass"><input type="checkbox" class="st-check"><span><strong>Try to book yourself online at 9 p.m.</strong>Can a customer book without calling? On a phone?</span></label></li>
+        <li><label class="glass"><input type="checkbox" class="st-check"><span><strong>Check your Google hours and photos.</strong>Right hours? Real photos of your crew and trucks?</span></label></li>
+      </ul>
+      <p class="selftest-result" id="st-result" aria-live="polite">Tick what you pass — we will read the score.</p>
+    </div>
+  </section>
+
+  <!-- CHECKS + DIAL -->
+  <section id="checks" aria-labelledby="checks-h">
+    <div class="wrap">
+      <h2 id="checks-h">What the audit checks</h2>
+      <p class="sub">The checks are the standard checks every good company should pass. The 300-point score is our own way of adding them up — not an official standard — and the math is shown in every report.</p>
+      <div class="grid cols3">
+        <div class="glass card reveal"><h3>Getting found</h3><p>Your Google listing, categories, service areas, photos, and hours. Do you show up when a customer near you searches?</p></div>
+        <div class="glass card reveal"><h3>Getting trusted</h3><p>Your reviews against the companies beside you in search. How reviews are asked for, and whether they get answered.</p></div>
+        <div class="glass card reveal"><h3>Getting booked</h3><p>Online booking, website contact paths, and missed-call text-back. Every way a ready customer can reach you, tested like a customer.</p></div>
+      </div>
+      <div class="glass tool reveal" style="margin-top:14px">
+        <div class="dial-wrap">
+          <div class="dial-box">
+            <svg width="240" height="140" viewBox="0 0 240 140" role="img" aria-label="Score dial showing a sample score out of 300">
+              <path d="M 20 125 A 100 100 0 0 1 220 125" fill="none" stroke="rgba(11,31,58,.14)" stroke-width="18" stroke-linecap="round"/>
+              <path id="dial-arc" d="M 20 125 A 100 100 0 0 1 220 125" fill="none" stroke="#b45309" stroke-width="18" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314"/>
+            </svg>
+            <div class="dial-num"><span id="dial-val">0</span><span class="dial-cap"> / 300</span></div>
+            <p class="dial-cap" id="dial-band">Drag the slider to see how a score reads.</p>
+          </div>
+          <div>
+            <h3>Three bands, one score</h3>
+            <p style="color:var(--steel);margin:0 0 14px">Found, trusted, and booked — 100 points each. A company can be strong in one and leaking in another. The report shows which, and what fixing it is worth.</p>
+            <label for="dial-range">Sample score</label>
+            <input id="dial-range" type="range" min="0" max="300" step="5" value="120" aria-describedby="dial-band">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">How it works</h2>
+      <p class="sub">Four steps, in order. You see your numbers before you pay for anything. Pricing is shared privately once you have seen them.</p>
+      <div class="grid cols2">
+        <div class="glass card step reveal"><span class="n" aria-hidden="true">1</span><h3>Free Revenue Leak Report</h3><p>Your score out of 300, your top 3 revenue leaks, and the math — in your inbox within 2 business days. Free. No obligation.</p></div>
+        <div class="glass card step reveal"><span class="n" aria-hidden="true">2</span><h3>Full audit, walked through with you</h3><p>If the report earns it, we audit the full footprint and walk through every leak with you. You pay only after the walkthrough, and the audit fee is credited in full toward the fixes.</p></div>
+        <div class="glass card step reveal"><span class="n" aria-hidden="true">3</span><h3>Leak fixes, live in 14 days</h3><p>Listing completion, a review system, online booking, missed-call text-back, website contact fixes. Fix one leak first if you prefer — judge us on that. Live within 14 days of registration approval, or your first month of monthly support is free.</p></div>
+        <div class="glass card step reveal"><span class="n" aria-hidden="true">4</span><h3>Monthly support, month-to-month</h3><p>We keep it working — listings, reviews, booking, and text-back checked monthly, with a plain scoreboard of what came in. Month-to-month. No contract. Cancel anytime.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERMS -->
+  <section id="trust" aria-labelledby="trust-h">
+    <div class="wrap">
+      <h2 id="trust-h">Clear terms, in writing</h2>
+      <p class="sub">Owners tell us the same stories about marketing vendors: locked contracts, accounts held hostage, reports nobody can read. Our terms are the opposite.</p>
+      <ul class="checks">
+        <li class="glass reveal"><strong>No contract</strong><span>Monthly support is month-to-month. Cancel anytime — no term, no auto-renew trap.</span></li>
+        <li class="glass reveal"><strong>Your number, your account, your data</strong><span>Your Google profile, phone number, and accounts stay in your name. If you leave, everything leaves with you.</span></li>
+        <li class="glass reveal"><strong>Pay after the walkthrough</strong><span>The audit is paid only after we walk through the findings, and credited in full toward the fixes.</span></li>
+        <li class="glass reveal"><strong>No dashboard to learn</strong><span>We run the system. You get the texts, the bookings, and a scoreboard you can read in a minute. About 15 minutes to start.</span></li>
+        <li class="glass reveal"><strong>Math shown</strong><span>Every score comes with the checks behind it. Judge the numbers yourself.</span></li>
+        <li class="glass reveal"><strong>Honest capacity</strong><span>We set up a small number of companies each month so the work stays done properly. If we are full, we say so plainly.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section id="who" aria-labelledby="who-h">
+    <div class="wrap">
+      <h2 id="who-h">Built for owner-operated companies</h2>
+      <p class="sub">Owner-operated service companies in Texas — typically 5 to 25 people, one location — the companies the big agencies price out. Pick your trade at the top of this page and the whole page speaks your language.</p>
+      <p class="sub">Digital Footprint for Business is managed by Victory Momoh. We serve Texas clients and measure ourselves the same way we measure your footprint: by the numbers, shown plainly.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">Questions owners ask</h2>
+      <div id="faq-list">
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p1" id="faq-b1">What exactly do I get in the free Revenue Leak Report?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p1" role="region" aria-labelledby="faq-b1"><p>Your online presence scored out of 300, your top 3 revenue leaks in plain words, and the math behind the score — in your inbox within 2 business days. Built from what customers already see: Google listing, reviews, website, online booking, and whether you advertise texting back missed calls.</p></div></div>
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p2" id="faq-b2">We already have online booking and good reviews. Do we still need text-back?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p2" role="region" aria-labelledby="faq-b2"><p>Yes. Booking serves the planner. Text-back catches the urgent caller whose call goes unanswered while your crew is out on a job. A missed call closes at zero percent, no matter how strong the rest is.</p></div></div>
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p3" id="faq-b3">Does text-back replace the person answering our phone?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p3" role="region" aria-labelledby="faq-b3"><p>No. It covers what they can't: after hours, weekends, and overflow. When a call goes unanswered, the customer gets a text within seconds and the conversation continues instead of moving to the next company in search.</p></div></div>
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p4" id="faq-b4">What does it cost?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p4" role="region" aria-labelledby="faq-b4"><p>The Revenue Leak Report is free. Pricing for the audit, fixes, and monthly support is shared privately once you have seen your numbers — judged against the leaks it fixes, not a guess. The audit is paid only after the walkthrough and credited in full toward the fixes. Monthly support is month-to-month, no contract.</p></div></div>
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p5" id="faq-b5">How much of my time does this take?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p5" role="region" aria-labelledby="faq-b5"><p>About 15 minutes to get started. We do the measuring, the setup, and the monthly checking. You get the report, the walkthrough, and a plain scoreboard.</p></div></div>
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p6" id="faq-b6">Who owns the accounts and the phone number?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p6" role="region" aria-labelledby="faq-b6"><p>You do. Your Google profile, your number, and your accounts are set up in your name and stay yours. Cancel anytime and keep everything.</p></div></div>
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p7" id="faq-b7">Is the 300-point score an official standard?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p7" role="region" aria-labelledby="faq-b7"><p>No, and we say so plainly. The checks are the standard checks — listing, reviews, booking, text-back. The 300-point score is our way of adding them up so companies can be compared. Math shown in every report.</p></div></div>
+        <div class="glass faq-item reveal"><h3 style="margin:0"><button class="faq-btn" type="button" aria-expanded="false" aria-controls="faq-p8" id="faq-b8">How fast do fixes go live?<span class="chev" aria-hidden="true">+</span></button></h3>
+          <div class="faq-panel" id="faq-p8" role="region" aria-labelledby="faq-b8"><p>Within 14 days of registration approval — or your first month of monthly support is free. "Live" means text-back firing on unanswered calls, your booking link working, and listing fixes submitted.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="report" aria-labelledby="report-h">
+    <div class="wrap">
+      <h2 id="report-h">Get your free Revenue Leak Report</h2>
+      <p class="sub">Tell us where to send it. Score out of 300 and your top 3 revenue leaks, within 2 business days.</p>
+      <div class="grid cols2">
+        <!--
+          FORM BACKEND PLUG-IN POINT:
+          This form uses a mailto fallback (see script) — it opens the visitor's
+          email app addressed to hello@digitalfootprintforbusiness.com with the
+          fields pre-filled. To plug in a real backend later, set the form action
+          to the endpoint URL, method="post", and remove the mailto script.
+          No backend is configured yet.
+        -->
+        <div>
+          <form id="report-form" class="glass tool" action="mailto:hello@digitalfootprintforbusiness.com" method="post" enctype="text/plain" novalidate>
+            <div class="form-grid">
+              <div><label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+                <span class="err" id="e-name">Please enter your name.</span></div>
+              <div><label for="f-company">Company name</label>
+                <input id="f-company" name="company" type="text" autocomplete="organization" required aria-describedby="e-company">
+                <span class="err" id="e-company">Please enter your company name.</span></div>
+              <div><label for="f-trade">Trade</label>
+                <select id="f-trade" name="trade" required aria-describedby="e-trade">
+                  <option value="">Select your trade</option><option>HVAC</option><option>Plumbing</option>
+                  <option>Auto repair</option><option>Roofing</option><option>Electrical</option>
+                  <option>Garage door</option><option>Water damage restoration</option><option>Dental</option>
+                  <option>Veterinary</option><option>Other service company</option>
+                </select><span class="err" id="e-trade">Please select your trade.</span></div>
+              <div><label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+                <span class="err" id="e-email">Please enter a valid email address.</span></div>
+              <div><label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+              <div><label for="f-website">Website or Google listing</label>
+                <input id="f-website" name="website" type="text" inputmode="url" placeholder="yourcompany.com"></div>
+              <div class="full">
+                <button class="btn" type="submit" style="width:100%">Send it — free Revenue Leak Report</button>
+                <p class="note">Submitting opens your email app with the details filled in — just press send. Prefer to write directly? Email <a href="mailto:hello@digitalfootprintforbusiness.com?subject=Free%20Revenue%20Leak%20Report">hello@digitalfootprintforbusiness.com</a> with your company name and city.</p>
+              </div>
+            </div>
+          </form>
+          <div class="glass success" id="form-success" role="status" tabindex="-1">
+            <h3>Ready to send</h3>
+            <p>Your email app should open with the request filled in — press send there and your free Revenue Leak Report is on its way within 2 business days. If nothing opened, email <a href="mailto:hello@digitalfootprintforbusiness.com?subject=Free%20Revenue%20Leak%20Report">hello@digitalfootprintforbusiness.com</a> with your company name and city.</p>
+          </div>
+        </div>
+        <div class="glass contact-card reveal">
+          <h3>Prefer to talk first?</h3>
+          <p>Call or text the Texas line, or send an email. You will reach Digital Footprint for Business, managed by Victory Momoh.</p>
+          <p><strong>Phone:</strong> <a href="tel:+16828885740">+1 (682) 888-5740</a><br>
+          <strong>Email:</strong> <a href="mailto:hello@digitalfootprintforbusiness.com">hello@digitalfootprintforbusiness.com</a></p>
+          <p>Serving owner-operated service companies across Texas — Dallas–Fort Worth, Houston, Austin, San Antonio, and beyond.</p>
+          <p><button class="btn ghost" type="button" data-open-assistant>Ask the assistant</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>Digital Footprint for Business</strong><br>Managed by Victory Momoh. Digital footprint audits for Texas service companies — getting found, trusted, and booked.</div>
+    <div><strong>Contact</strong><br><a href="mailto:hello@digitalfootprintforbusiness.com">hello@digitalfootprintforbusiness.com</a><br><a href="tel:+16828885740">+1 (682) 888-5740</a></div>
+    <div><strong>Legal</strong><br>
+      <!-- Placeholder: privacy/terms live on the existing sign-up page.
+           Replace with on-domain /privacy and /terms when they exist. -->
+      <a href="https://bgv-tech.github.io/digital-footprint/">Privacy &amp; terms</a><br>
+      <a href="#report">Free Revenue Leak Report</a></div>
+  </div>
+  <div class="wrap" style="margin-top:22px"><span>© 2026 Digital Footprint for Business. Benchmark figures from our measurement of 20 owner-operated Dallas–Fort Worth service companies, December 2026.</span></div>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<div class="sticky-cta" role="navigation" aria-label="Quick actions">
+  <a class="btn ghost" href="tel:+16828885740">Call us</a>
+  <a class="btn" href="#report">Free Report</a>
+</div>
+
+<!-- Assistant widget.
+     Works today from a built-in knowledge base (no server, no API key in page).
+     LLM BACKEND PLUG-IN POINT: later, point ASSISTANT_ENDPOINT in the script
+     at a serverless function that holds the API key server-side. Never put an
+     API key in this page. -->
+<button class="assistant-fab" id="assistant-fab" type="button" aria-expanded="false" aria-controls="assistant-panel">Ask a question</button>
+<div class="assistant-panel" id="assistant-panel" role="dialog" aria-modal="false" aria-labelledby="assistant-title">
+  <div class="assistant-head">
+    <div><strong id="assistant-title">Digital Footprint Assistant</strong>
+    <small>Automated answers — not a person. For a human: hello@digitalfootprintforbusiness.com</small></div>
+    <button class="assistant-close" id="assistant-close" type="button" aria-label="Close assistant">&times;</button>
+  </div>
+  <div class="assistant-log" id="assistant-log" aria-live="polite" aria-label="Assistant conversation" tabindex="0"></div>
+  <button class="new-msg-pill" id="new-msg-pill" type="button" hidden>New message &#8595;</button>
+  <div class="chips" id="assistant-chips" aria-label="Quick questions"></div>
+  <form class="assistant-form" id="assistant-form">
+    <label class="skip" for="assistant-input" style="position:absolute;left:-9999px">Your question</label>
+    <input id="assistant-input" type="text" autocomplete="off" placeholder="Ask about the free report, text-back, trades…">
+    <button class="btn small" type="submit">Send</button>
+  </form>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  /* ---------- Trade data: one trade at a time (audience rule) ---------- */
+  var TRADES = {
+    hvac: { label: 'HVAC', form: 'HVAC',
+      headline: 'HVAC companies: get found, trusted, and booked.',
+      leak: 'It is 98 degrees. A homeowner calls while your techs are on roofs and in attics. Nobody answers, no text comes back, and they call the next HVAC company on Google. That install was yours to lose.',
+      customer: 'My AC just quit. Can someone come today?',
+      reply: 'We can. A tech can be there this afternoon — what is the address?',
+      jobValue: 450 },
+    plumbing: { label: 'Plumbing', form: 'Plumbing',
+      headline: 'Plumbing companies: get found, trusted, and booked.',
+      leak: 'A pipe bursts at 7 p.m. The homeowner calls, your crew is under a house, nobody answers, no text comes back. They call the next plumber — and the emergency job is gone.',
+      customer: 'Water is coming through my ceiling. Can you come now?',
+      reply: 'We can. Shut off the main if you can — what is the address?',
+      jobValue: 450 },
+    roofing: { label: 'Roofing', form: 'Roofing',
+      headline: 'Roofing companies: get found, trusted, and booked.',
+      leak: 'After a storm, a homeowner calls three roofers. Two never answer and never text back. The third replies in seconds and books the inspection. Guess who gets the roof.',
+      customer: 'Storm took shingles off last night. Can you look this week?',
+      reply: 'We can inspect this week. What is the address and a good time?',
+      jobValue: 2500 },
+    electrical: { label: 'Electrical', form: 'Electrical',
+      headline: 'Electrical contractors: get found, trusted, and booked.',
+      leak: 'Half a house goes dark. The owner calls while your electricians are on a panel job. No answer, no text back — so they call the next electrician in search.',
+      customer: 'Half my house lost power. Can someone check it today?',
+      reply: 'We can. A tech can swing by today — what is the address?',
+      jobValue: 750 },
+    garage: { label: 'Garage door', form: 'Garage door',
+      headline: 'Garage door companies: get found, trusted, and booked.',
+      leak: 'A spring snaps and the car is trapped. The owner calls from the driveway, nobody answers, no text comes back. The next garage door company gets the repair.',
+      customer: 'My garage door will not open and my car is stuck inside.',
+      reply: 'We can get you out today. What is the address?',
+      jobValue: 400 },
+    restoration: { label: 'Restoration', form: 'Water damage restoration',
+      headline: 'Restoration companies: first answer wins the job.',
+      leak: 'Water damage does not wait. The first company to respond gets the job — an unanswered call with no text back hands it to whoever answers next.',
+      customer: 'My water heater flooded the laundry room. Help?',
+      reply: 'We are on it. A crew can head your way — what is the address?',
+      jobValue: 1500 },
+    dental: { label: 'Dental', form: 'Dental',
+      headline: 'Dental practices: get found, trusted, and booked.',
+      leak: 'A patient in pain calls at lunch, the front desk is with a patient, and no text comes back. They book with the next practice that answers.',
+      customer: 'I have a bad toothache. Do you have anything today?',
+      reply: 'Sorry you are hurting. We can see you today — what is your name?',
+      jobValue: 300 },
+    auto: { label: 'Auto repair', form: 'Auto repair',
+      headline: 'Auto repair shops: get found, trusted, and booked.',
+      leak: 'A driver with a warning light calls while your techs are under cars. No answer, no text back — they drive to the next shop in search.',
+      customer: 'My check-engine light is on. Can you look at it this week?',
+      reply: 'We can. We have openings this week — what do you drive?',
+      jobValue: 500 }
+  };
+  var currentTrade = 'hvac';
+
+  var selector = document.getElementById('trade-selector');
+  Object.keys(TRADES).forEach(function (key) {
+    var li = document.createElement('li');
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = TRADES[key].label;
+    b.setAttribute('aria-pressed', key === currentTrade ? 'true' : 'false');
+    b.setAttribute('data-trade', key);
+    b.addEventListener('click', function () { setTrade(key); });
+    li.appendChild(b); selector.appendChild(li);
+  });
+
+  function setTrade(key) {
+    currentTrade = key;
+    var t = TRADES[key];
+    selector.querySelectorAll('button').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-trade') === key ? 'true' : 'false');
+    });
+    document.getElementById('hero-h').textContent = t.headline;
+    document.getElementById('leak-example').textContent = t.leak;
+    document.getElementById('sim-b2').textContent = t.customer;
+    document.getElementById('sim-b3').textContent = t.reply;
+    var formTrade = document.getElementById('f-trade');
+    if (formTrade) formTrade.value = t.form;
+    var val = document.getElementById('c-value');
+    if (val) { val.value = t.jobValue; calc(); }
+    simReset();
+    document.getElementById('sim-state').textContent = 'Ready when you are.';
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduced) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else { revealEls.forEach(function (el) { el.classList.add('in'); }); }
+
+  /* ---------- Counters ---------- */
+  function animateCount(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (reduced || !target) { el.textContent = target + suffix; return; }
+    var start = null, dur = 1200;
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  if ('IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { animateCount(en.target); cio.unobserve(en.target); }
+      });
+    }, { threshold: 0.4 });
+    counters.forEach(function (el) { cio.observe(el); });
+  } else { counters.forEach(animateCount); }
+
+  /* ---------- Simulator ---------- */
+  var simState = document.getElementById('sim-state');
+  var simCaller = document.getElementById('sim-caller');
+  var bubbles = ['sim-b1', 'sim-b2', 'sim-b3'].map(function (id) { return document.getElementById(id); });
+  var saved = document.getElementById('sim-saved');
+  var runBtn = document.getElementById('sim-run');
+  var replayBtn = document.getElementById('sim-replay');
+  var timers = [];
+  function simReset() {
+    timers.forEach(clearTimeout); timers = [];
+    bubbles.forEach(function (b) { b.classList.remove('show'); });
+    saved.classList.remove('show');
+    simCaller.classList.remove('ringing');
+    if (runBtn) runBtn.disabled = false;
+  }
+  function simRun() {
+    simReset(); runBtn.disabled = true;
+    var t = reduced ? [0, 0, 0, 0, 0] : [0, 2200, 3100, 4600, 6100];
+    simState.textContent = 'Ringing… crew is out on a job.';
+    simCaller.classList.add('ringing');
+    timers.push(setTimeout(function () {
+      simCaller.classList.remove('ringing');
+      simState.textContent = 'Call unanswered. Text-back fires within seconds:';
+      bubbles[0].classList.add('show');
+    }, t[1]));
+    timers.push(setTimeout(function () { bubbles[1].classList.add('show'); }, t[2]));
+    timers.push(setTimeout(function () { bubbles[2].classList.add('show'); }, t[3]));
+    timers.push(setTimeout(function () {
+      simState.textContent = 'Conversation kept. The job stays yours to win.';
+      saved.classList.add('show'); runBtn.disabled = false; replayBtn.hidden = false;
+    }, t[4]));
+  }
+  runBtn.addEventListener('click', simRun);
+  replayBtn.addEventListener('click', simRun);
+
+  /* ---------- Calculator (sliders) ---------- */
+  var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+  function calc() {
+    var missed = Math.max(0, parseFloat(document.getElementById('c-missed').value) || 0);
+    var value = Math.max(0, parseFloat(document.getElementById('c-value').value) || 0);
+    var close = Math.min(100, Math.max(0, parseFloat(document.getElementById('c-close').value) || 0)) / 100;
+    var month = missed * 4.33 * value * close;
+    document.getElementById('c-month').textContent = fmt(month);
+    document.getElementById('c-year').textContent = fmt(month * 12);
+    document.getElementById('o-missed').textContent = missed;
+    document.getElementById('o-value').textContent = fmt(value);
+    document.getElementById('o-close').textContent = Math.round(close * 100) + '%';
+    return month;
+  }
+  ['c-missed', 'c-value', 'c-close'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', calc);
+  });
+  calc();
+
+  /* ---------- Before / after ---------- */
+  var BA = {
+    before: '<h3>Before — jobs leak away</h3><ul>' +
+      '<li><strong>Missed call, no text back.</strong> The customer calls the next company.</li>' +
+      '<li><strong>Thin reviews.</strong> You lose the side-by-side comparison before the phone rings.</li>' +
+      '<li><strong>No online booking.</strong> The 9 p.m. customer has no way in.</li>' +
+      '<li><strong>Google listing half-finished.</strong> Wrong hours, few photos, missing services.</li></ul>',
+    after: '<h3>After — jobs get booked</h3><ul>' +
+      '<li><strong>Every missed call gets a text in seconds.</strong> The conversation stays yours.</li>' +
+      '<li><strong>Reviews asked for and answered.</strong> You win the comparison.</li>' +
+      '<li><strong>Booking works at 9 p.m. on a phone.</strong> Customers book themselves in.</li>' +
+      '<li><strong>Listing complete and checked monthly.</strong> Right hours, real photos, every service listed.</li></ul>'
+  };
+  var baPanel = document.getElementById('ba-panel');
+  var baBefore = document.getElementById('ba-before-btn');
+  var baAfter = document.getElementById('ba-after-btn');
+  function setBA(which) {
+    baPanel.innerHTML = BA[which];
+    baBefore.setAttribute('aria-pressed', which === 'before' ? 'true' : 'false');
+    baAfter.setAttribute('aria-pressed', which === 'after' ? 'true' : 'false');
+  }
+  baBefore.addEventListener('click', function () { setBA('before'); });
+  baAfter.addEventListener('click', function () { setBA('after'); });
+  setBA('before');
+
+  /* ---------- Self-test ---------- */
+  var stChecks = document.querySelectorAll('.st-check');
+  var stResult = document.getElementById('st-result');
+  function selfTest() {
+    var passed = 0;
+    stChecks.forEach(function (c) { if (c.checked) passed++; });
+    var msg = passed === 0 ? 'Tick what you pass — we will read the score.'
+      : passed <= 2 ? 'You passed ' + passed + ' of 5. That is a leaking footprint — the free report will name your top 3 leaks.'
+      : passed <= 4 ? 'You passed ' + passed + ' of 5. Close — the gaps left are exactly what the free report measures.'
+      : '5 of 5. Strong footprint. Text-back and reviews still protect the lead — the free report confirms it with numbers.';
+    stResult.textContent = msg;
+    return passed;
+  }
+  stChecks.forEach(function (c) { c.addEventListener('change', selfTest); });
+
+  /* ---------- Score dial ---------- */
+  var range = document.getElementById('dial-range');
+  var arc = document.getElementById('dial-arc');
+  var dialVal = document.getElementById('dial-val');
+  var dialBand = document.getElementById('dial-band');
+  var ARC = 314;
+  function dial() {
+    var v = parseInt(range.value, 10);
+    dialVal.textContent = v;
+    arc.style.strokeDashoffset = String(ARC * (1 - v / 300));
+    arc.style.stroke = v < 100 ? '#b42318' : (v < 200 ? '#b45309' : '#166534');
+    dialBand.textContent = v < 100 ? 'Leaking hard — customers struggle to find, trust, or reach the company.'
+      : (v < 200 ? 'Middle of the market — real leaks to fix, starting with the top 3.'
+      : 'Strong footprint — text-back and review systems protect the lead.');
+  }
+  range.addEventListener('input', dial); dial();
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-btn').forEach(function (b) {
+        b.setAttribute('aria-expanded', 'false');
+        document.getElementById(b.getAttribute('aria-controls')).style.maxHeight = '0';
+      });
+      if (!open) { btn.setAttribute('aria-expanded', 'true'); panel.style.maxHeight = panel.scrollHeight + 'px'; }
+    });
+  });
+
+  /* ---------- Form ---------- */
+  var form = document.getElementById('report-form');
+  function validateField(id, errId, test) {
+    var el = document.getElementById(id), err = document.getElementById(errId);
+    var ok = test(el.value.trim());
+    el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    err.classList.toggle('show', !ok);
+    return ok;
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var checks = [
+      validateField('f-name', 'e-name', function (v) { return v.length > 0; }),
+      validateField('f-company', 'e-company', function (v) { return v.length > 0; }),
+      validateField('f-trade', 'e-trade', function (v) { return v.length > 0; }),
+      validateField('f-email', 'e-email', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); })
+    ];
+    if (checks.indexOf(false) !== -1) {
+      var firstBad = form.querySelector('[aria-invalid="true"]');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var subject = 'Free Revenue Leak Report — ' + (v('f-company') || 'my company');
+    var body = ['Please send my free Revenue Leak Report.', '', 'Name: ' + v('f-name'),
+      'Company: ' + v('f-company'), 'Trade: ' + v('f-trade'), 'Email: ' + v('f-email'),
+      'Phone: ' + v('f-phone'), 'Website / Google listing: ' + v('f-website')].join('\n');
+    var success = document.getElementById('form-success');
+    success.classList.add('show'); success.focus();
+    window.location.href = 'mailto:hello@digitalfootprintforbusiness.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+  ['f-name', 'f-company', 'f-trade', 'f-email'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', function () {
+      this.setAttribute('aria-invalid', 'false');
+      var err = document.getElementById('e-' + id.slice(2));
+      if (err) err.classList.remove('show');
+    });
+  });
+
+  /* ---------- Assistant (built-in knowledge base; no server, no key) ----------
+     LLM BACKEND PLUG-IN POINT: set ASSISTANT_ENDPOINT to a serverless
+     function URL that holds the API key server-side. Never put a key here. */
+  var ASSISTANT_ENDPOINT = null;
+  var KB = [
+    { k: ['free report', 'revenue leak report', 'report', 'score', '300'],
+      a: 'The free Revenue Leak Report scores your online presence out of 300 and names your top 3 revenue leaks, with the math shown. It lands in your inbox within 2 business days. Start here on this page under "Get your free Revenue Leak Report," or email hello@digitalfootprintforbusiness.com with your company name and city.' },
+    { k: ['text-back', 'text back', 'missed call', 'missed calls'],
+      a: 'Missed-call text-back: when a call goes unanswered, the customer gets a text within seconds and the conversation continues. It covers after hours, weekends, and overflow — it does not replace the person answering your phone. A missed call closes at zero percent; try the simulator on this page to watch it work.' },
+    { k: ['price', 'cost', 'how much', 'pricing', 'charge'],
+      a: 'The Revenue Leak Report is free. Pricing for the audit, fixes, and monthly support is shared privately once you have seen your numbers, so it is judged against the leaks it fixes. The audit is paid only after the walkthrough and credited in full toward the fixes. Monthly support is month-to-month — no contract.' },
+    { k: ['contract', 'cancel', 'locked', 'term'],
+      a: 'No contract. Monthly support is month-to-month and you can cancel anytime. Your Google profile, phone number, and accounts stay in your name — if you leave, everything leaves with you.' },
+    { k: ['how does it work', 'how it works', 'process', 'steps', 'start', 'begin', 'sign up'],
+      a: 'Four steps: 1) Free Revenue Leak Report — score out of 300, top 3 leaks, within 2 business days. 2) Full audit walked through with you; pay only after the walkthrough, credited in full toward fixes. 3) Fixes live within 14 days of registration approval, or your first support month is free. 4) Monthly support, month-to-month, no contract. About 15 minutes of your time to start.' },
+    { k: ['trade', 'trades', 'who', 'serve', 'hvac', 'plumb', 'roof', 'electric', 'dental', 'auto', 'garage', 'restoration', 'vet'],
+      a: 'We serve owner-operated service companies in Texas — typically 5 to 25 people, one location. Pick your trade at the top of this page: HVAC, plumbing, roofing, electrical, garage door, restoration, dental, and auto repair are all covered, plus other call-first trades.' },
+    { k: ['texas', 'where', 'area', 'dallas', 'houston', 'austin', 'san antonio', 'fort worth'],
+      a: 'We serve Texas clients — Dallas–Fort Worth first, and Houston, Austin, San Antonio, and beyond. Our benchmark measured 20 owner-operated Dallas–Fort Worth companies: median 85 Google reviews, 40% with no online booking, only 2 of 20 advertising text-back.' },
+    { k: ['benchmark', '85', 'reviews', '40%', 'measured', 'data', 'numbers'],
+      a: 'Our benchmark: 20 owner-operated Dallas–Fort Worth service companies measured in December 2026. The middle company has 85 Google reviews. 40% have no online booking. Only 2 of 20 advertise texting back missed calls. Your free report shows where your company sits against those numbers.' },
+    { k: ['booking', 'book online', 'online booking', 'schedule'],
+      a: 'Online booking lets the planner book at 9 p.m. without calling — 40% of the companies we measured do not have it. Booking and text-back work together: booking serves the planner, text-back catches the urgent caller. The audit checks both.' },
+    { k: ['review', 'google', 'listing', 'found', 'search'],
+      a: 'Getting found and trusted: your Google listing, categories, photos, hours, and reviews against the companies beside you in search. The middle company we measured has 85 reviews; a quarter have 20 or fewer. The free report scores your listing and reviews out of 300 with the math shown.' },
+    { k: ['time', 'long', 'fast', '14 days', 'when'],
+      a: 'The free report arrives within 2 business days. Getting started takes about 15 minutes of your time. Fixes go live within 14 days of registration approval, or your first month of monthly support is free.' },
+    { k: ['own', 'ownership', 'my number', 'my account', 'data'],
+      a: 'You own everything: your Google profile, your phone number, and your accounts are set up in your name and stay yours. Cancel anytime and keep it all.' },
+    { k: ['contact', 'phone', 'email', 'call', 'human', 'person', 'victory', 'manager'],
+      a: 'Digital Footprint for Business is managed by Victory Momoh. Email hello@digitalfootprintforbusiness.com or call/text +1 (682) 888-5740. I am an automated assistant, not a person — for anything beyond these answers, that email reaches a human.' },
+    { k: ['hello', 'hi', 'hey'],
+      a: 'Hello — I can answer questions about the free Revenue Leak Report, missed-call text-back, how it works, and the trades we serve in Texas. What would you like to know?' }
+  ];
+  var FALLBACK = 'I do not have a certain answer for that, and I will not guess. Email hello@digitalfootprintforbusiness.com or call/text +1 (682) 888-5740 and a human will answer. Meanwhile, the free Revenue Leak Report on this page is the fastest way to see your numbers.';
+  var CHIPS = ['What is the free report?', 'Estimate my leak', 'How does text-back work?', 'What trades?', 'How do I start?', 'What does it cost?', 'Send my free report'];
+
+  var panel = document.getElementById('assistant-panel');
+  var fab = document.getElementById('assistant-fab');
+  var log = document.getElementById('assistant-log');
+  var chipsBox = document.getElementById('assistant-chips');
+  var aForm = document.getElementById('assistant-form');
+  var aInput = document.getElementById('assistant-input');
+  var transcript = [];
+  var leadStep = 0, lead = {};
+  var pill = document.getElementById('new-msg-pill');
+
+  /* Chat scrolling: stick to newest only when already near the bottom
+     (or the visitor just sent); never yank the view while reading history. */
+  function nearBottom() {
+    return log.scrollHeight - log.scrollTop - log.clientHeight < 90;
+  }
+  function scrollLogToBottom() {
+    if (typeof log.scrollTo === 'function') {
+      try { log.scrollTo({ top: log.scrollHeight, behavior: reduced ? 'auto' : 'smooth' }); }
+      catch (e) { log.scrollTop = log.scrollHeight; }
+    } else { log.scrollTop = log.scrollHeight; }
+    pill.hidden = true;
+  }
+  function appendToLog(node, force) {
+    var stick = force || nearBottom();
+    log.appendChild(node);
+    if (stick) { scrollLogToBottom(); } else { pill.hidden = false; }
+    return node;
+  }
+  log.addEventListener('scroll', function () { if (nearBottom()) pill.hidden = true; }, { passive: true });
+  pill.addEventListener('click', scrollLogToBottom);
+
+  /* Keep the panel inside the visible viewport when the phone keyboard opens:
+     visualViewport shrinks where 100vh/dvh do not (iOS Safari). */
+  function syncViewport() {
+    var vv = window.visualViewport;
+    if (!vv) return;
+    var root = document.documentElement.style;
+    root.setProperty('--avh', vv.height + 'px');
+    var kb = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+    root.setProperty('--kb', kb + 'px');
+  }
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', syncViewport);
+    window.visualViewport.addEventListener('scroll', syncViewport);
+  }
+  window.addEventListener('resize', syncViewport);
+  window.addEventListener('orientationchange', syncViewport);
+  syncViewport();
+
+  function addMsg(text, who) {
+    var d = document.createElement('div');
+    d.className = 'msg ' + who; d.textContent = text;
+    appendToLog(d, who === 'user');
+    transcript.push((who === 'user' ? 'Visitor: ' : 'Assistant: ') + text);
+    return d;
+  }
+  function answer(q) {
+    var s = ' ' + q.toLowerCase() + ' ';
+    var best = null, bestScore = 0;
+    KB.forEach(function (item) {
+      var score = 0;
+      item.k.forEach(function (kw) { if (s.indexOf(kw) !== -1) score += kw.length; });
+      if (score > bestScore) { bestScore = score; best = item; }
+    });
+    return best ? best.a : FALLBACK;
+  }
+  function botReply(text) {
+    var typing = document.createElement('div');
+    typing.className = 'typing'; typing.textContent = 'Assistant is typing…';
+    appendToLog(typing, false);
+    setTimeout(function () { typing.remove(); addMsg(text, 'bot'); }, reduced ? 0 : 550);
+  }
+  var calcCount = 0, lastEstimate = null;
+  function leakEstimate(missed, value, close) {
+    var monthly = missed * 4.33 * value * (close / 100);
+    return { monthly: monthly, annual: monthly * 12 };
+  }
+  function fmtMoney(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+  function showLeakSliders() {
+    calcCount++;
+    var id = 'cc' + calcCount;
+    var box = document.createElement('div');
+    box.className = 'chat-calc';
+    var h = document.createElement('h4'); h.textContent = 'Estimate your revenue leak';
+    var sub = document.createElement('p'); sub.className = 'cc-sub';
+    sub.textContent = 'Move the sliders to your numbers. This is an estimate from your inputs only — the free report measures your real leaks.';
+    box.appendChild(h); box.appendChild(sub);
+    var fields = [
+      { key: 'missed', label: 'Missed calls per week', min: 0, max: 30, step: 1,
+        val: 3, fmt: function (v) { return v; }, aria: function (v) { return v + ' missed calls per week'; } },
+      { key: 'value', label: 'Average job value', min: 50, max: 5000, step: 25,
+        val: TRADES[currentTrade].jobValue, fmt: fmtMoney, aria: function (v) { return 'average job value ' + fmtMoney(v); } },
+      { key: 'close', label: 'Jobs you win when you reach the caller', min: 0, max: 100, step: 5,
+        val: 40, fmt: function (v) { return v + '%'; }, aria: function (v) { return v + ' percent close rate'; } }
+    ];
+    var inputs = {};
+    fields.forEach(function (f) {
+      var row = document.createElement('div'); row.className = 'slider-row';
+      var lab = document.createElement('label');
+      lab.setAttribute('for', id + '-' + f.key);
+      lab.appendChild(document.createTextNode(f.label + ' '));
+      var out = document.createElement('output');
+      out.setAttribute('for', id + '-' + f.key); out.textContent = f.fmt(f.val);
+      lab.appendChild(out);
+      var inp = document.createElement('input');
+      inp.type = 'range'; inp.id = id + '-' + f.key;
+      inp.min = f.min; inp.max = f.max; inp.step = f.step; inp.value = f.val;
+      inp.setAttribute('aria-valuetext', f.aria(f.val));
+      row.appendChild(lab); row.appendChild(inp); box.appendChild(row);
+      inputs[f.key] = { inp: inp, out: out, f: f };
+    });
+    var outGrid = document.createElement('div'); outGrid.className = 'cc-out';
+    outGrid.setAttribute('aria-live', 'polite');
+    function outBox(k) {
+      var d = document.createElement('div'); d.className = 'out';
+      var kk = document.createElement('div'); kk.className = 'k'; kk.textContent = k;
+      var v = document.createElement('div'); v.className = 'v';
+      d.appendChild(kk); d.appendChild(v); outGrid.appendChild(d); return v;
+    }
+    var mEl = outBox('Estimated leak / month');
+    var yEl = outBox('Estimated leak / year');
+    box.appendChild(outGrid);
+    var formula = document.createElement('p'); formula.className = 'cc-formula';
+    formula.textContent = 'Formula: missed calls per week x 4.33 weeks x average job value x close rate. Estimate only — no industry statistics, just your numbers.';
+    box.appendChild(formula);
+    var cta = document.createElement('button');
+    cta.type = 'button'; cta.className = 'btn small';
+    cta.textContent = 'Send my free Revenue Leak Report';
+    cta.addEventListener('click', function () {
+      if (leadStep === 0) handleUser('Send my free report');
+    });
+    box.appendChild(cta);
+    function update() {
+      var m = +inputs.missed.inp.value, v = +inputs.value.inp.value, c = +inputs.close.inp.value;
+      Object.keys(inputs).forEach(function (k) {
+        var it = inputs[k];
+        it.out.textContent = it.f.fmt(+it.inp.value);
+        it.inp.setAttribute('aria-valuetext', it.f.aria(+it.inp.value));
+      });
+      var est = leakEstimate(m, v, c);
+      mEl.textContent = fmtMoney(est.monthly);
+      yEl.textContent = fmtMoney(est.annual);
+      lastEstimate = { missed: m, value: v, close: c, monthly: est.monthly, annual: est.annual };
+    }
+    Object.keys(inputs).forEach(function (k) { inputs[k].inp.addEventListener('input', update); });
+    update();
+    log.appendChild(box);
+    /* Show the sliders from their top, not scrolled past them. */
+    log.scrollTop = Math.max(0, box.offsetTop - 12);
+    pill.hidden = true;
+    transcript.push('Assistant: [leak estimator sliders shown]');
+    return box;
+  }
+  function botReplyThen(text, fn) {
+    var typing = document.createElement('div');
+    typing.className = 'typing'; typing.textContent = 'Assistant is typing…';
+    appendToLog(typing, false);
+    setTimeout(function () { typing.remove(); if (text) addMsg(text, 'bot'); fn(); }, reduced ? 0 : 550);
+  }
+  function handleUser(text) {
+    addMsg(text, 'user');
+    if (leadStep === 1) { lead.name = text; leadStep = 2; botReply('Thanks, ' + text + '. What is your company name and city?'); return; }
+    if (leadStep === 2) { lead.company = text; leadStep = 3; botReply('And the best email for your free Revenue Leak Report?'); return; }
+    if (leadStep === 3) {
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text.trim())) { botReply('That email does not look complete — mind checking it? Example: you@yourcompany.com'); return; }
+      lead.email = text.trim(); leadStep = 0;
+      var subject = 'Free Revenue Leak Report — ' + lead.company;
+      var body = 'Please send my free Revenue Leak Report.\n\nName: ' + lead.name +
+        '\nCompany: ' + lead.company + '\nEmail: ' + lead.email +
+        '\nTrade selected on page: ' + TRADES[currentTrade].label +
+        (lastEstimate ? '\nLeak estimate from assistant sliders: ' + lastEstimate.missed +
+          ' missed calls/week, ' + fmtMoney(lastEstimate.value) + ' average job, ' +
+          lastEstimate.close + '% close rate = about ' + fmtMoney(lastEstimate.monthly) +
+          '/month (' + fmtMoney(lastEstimate.annual) + '/year), estimate only.' : '') +
+        '\n\nAssistant transcript:\n' + transcript.join('\n');
+      botReply('Ready. I am opening your email app addressed to hello@digitalfootprintforbusiness.com with your details filled in — just press send. Your report arrives within 2 business days.');
+      setTimeout(function () {
+        window.location.href = 'mailto:hello@digitalfootprintforbusiness.com?subject=' +
+          encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      }, reduced ? 0 : 700);
+      return;
+    }
+    if (/send my free report|get.*report|start.*report/i.test(text)) {
+      leadStep = 1; botReply('Good call — it is free. What is your name?'); return;
+    }
+    if (/estimate my leak|calculator|calculate|how much.*(losing|leak)|leak.*(cost|estimate|worth)|losing.*(month|year|money)/i.test(text)) {
+      botReplyThen('Let us put your own numbers on it — no industry statistics, just your missed calls, your average job, and how often you win when you reach the caller.', showLeakSliders);
+      return;
+    }
+    if (/\b(price|cost|how much|pricing|charge)\b/i.test(text)) {
+      botReplyThen(answer(text) + ' Meanwhile, here is what a leak can cost — with your numbers:', showLeakSliders);
+      return;
+    }
+    botReply(answer(text));
+  }
+  CHIPS.forEach(function (chip) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = chip;
+    b.addEventListener('click', function () { handleUser(chip); });
+    chipsBox.appendChild(b);
+  });
+  aForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var text = aInput.value.trim();
+    if (!text) return;
+    aInput.value = '';
+    handleUser(text);
+  });
+  var greeted = false;
+  function toggleAssistant(open) {
+    panel.classList.toggle('open', open);
+    document.body.classList.toggle('assistant-open', open);
+    fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) {
+      syncViewport();
+      if (!greeted) {
+        greeted = true;
+        addMsg('Hello — I am the Digital Footprint Assistant, an automated helper (not a person). Ask me about the free Revenue Leak Report, missed-call text-back, or how it works for your trade in Texas.', 'bot');
+      }
+      scrollLogToBottom();
+      /* Do not pop the keyboard over the conversation on phones. */
+      if (window.innerWidth > 760) aInput.focus();
+    } else { fab.focus(); }
+  }
+  fab.addEventListener('click', function () { toggleAssistant(!panel.classList.contains('open')); });
+  document.getElementById('assistant-close').addEventListener('click', function () { toggleAssistant(false); });
+  document.querySelectorAll('[data-open-assistant]').forEach(function (b) {
+    b.addEventListener('click', function () { toggleAssistant(true); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && panel.classList.contains('open')) toggleAssistant(false);
+  });
+
+  /* Test hooks (harmless in production; used by the build test suite) */
+  window.__dfb = { answer: answer, calc: calc, setTrade: setTrade, setBA: setBA,
+    leakEstimate: leakEstimate, showLeakSliders: showLeakSliders, handleUser: handleUser,
+    nearBottom: nearBottom, scrollLogToBottom: scrollLogToBottom, syncViewport: syncViewport,
+    selfTest: selfTest, TRADES: TRADES, FALLBACK: FALLBACK, endpoint: ASSISTANT_ENDPOINT };
+})();
+</script>
+</body>
+</html>
