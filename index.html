@@ -110,20 +110,37 @@ h3{font-size:1.12rem;margin:0 0 8px}
 .checks strong{display:block;margin-bottom:4px;color:var(--ink)}
 .checks span{color:var(--steel)}
 /* Simulator */
-.sim{display:grid;gap:22px;margin-top:26px;align-items:center}
-.phone{width:min(310px,100%);margin:0 auto;background:linear-gradient(170deg,#12283f,#0b1f3a);color:#f4f7fa;border:1px solid rgba(255,255,255,.26);
-  border-radius:34px;padding:16px 16px 20px;box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.18)}
+.sim{display:grid;gap:22px;margin-top:26px;align-items:center;padding-bottom:76px}
+.sim-steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.sim-steps li{display:flex;gap:11px;align-items:flex-start;padding:10px 12px;border-radius:12px;color:var(--steel);
+  border:1px solid transparent;transition:background .3s ease,border-color .3s ease,color .3s ease}
+.sim-steps .sn{flex:none;width:26px;height:26px;border-radius:50%;background:#e2e8f0;color:var(--steel);
+  display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+.sim-steps strong{color:var(--ink)}
+.sim-steps li.active{background:#fff7ed;border-color:rgba(194,65,12,.45);color:var(--ink)}
+.sim-steps li.active .sn{background:var(--accent);color:#fff}
+.sim-steps li.done{color:var(--steel)}
+.sim-steps li.done .sn{background:#166534;color:#fff}
+.phone{width:min(330px,100%);margin:0 auto;background:linear-gradient(170deg,#12283f,#0b1f3a);color:#ffffff;border:1px solid rgba(255,255,255,.26);
+  border-radius:34px;padding:16px 16px 22px;box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.18)}
 .phone .notch{width:96px;height:5px;border-radius:99px;background:rgba(255,255,255,.28);margin:0 auto 16px}
-.phone .who{text-align:center;color:#a3b4c6;font-size:.86rem;margin:0}
-.phone .caller{text-align:center;font-weight:800;font-size:1.14rem;margin:2px 0 4px}
-.phone .state{text-align:center;color:#c2cfdd;font-size:.94rem;min-height:1.4em;margin:0 0 14px}
-.bubble{max-width:88%;padding:12px 15px;border-radius:18px;font-size:.95rem;line-height:1.42;margin:0 0 10px;
-  opacity:0;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease}
-.bubble.show{opacity:1;transform:none}
-.bubble.in{background:rgba(255,255,255,.14);border:1px solid var(--border);border-bottom-left-radius:5px}
-.bubble.out{background:var(--green-dark);color:#fff;margin-left:auto;border-bottom-right-radius:5px}
-.saved{display:none;text-align:center;font-weight:800;color:#7ee2ae;margin:12px 0 0;font-size:1.05rem}
-.saved.show{display:block}
+.conviction .phone .who{text-align:center;color:#cbd5e1;font-size:.86rem;margin:0;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.conviction .phone .caller{text-align:center;color:#ffffff;font-weight:800;font-size:1.2rem;margin:2px 0 4px}
+.conviction .phone .state{text-align:center;color:#e2e8f0;font-size:.95rem;font-weight:600;min-height:2.7em;margin:0 0 14px}
+.phone .callbar{display:none;text-align:center;background:#7f1d1d;color:#ffffff;font-weight:800;border-radius:12px;
+  padding:10px 12px;margin:0 0 14px;font-size:.95rem}
+.phone .callbar.show{display:block}
+.conviction .phone .bubble{max-width:90%;padding:12px 15px;border-radius:18px;font-size:.98rem;line-height:1.45;margin:0 0 12px;
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease,visibility .35s}
+.conviction .phone .bubble.show{opacity:1;visibility:visible;transform:none}
+.conviction .phone .bubble.in{background:#ffffff;color:#0b1f3a;border:1px solid #ffffff;border-bottom-left-radius:5px;font-weight:600}
+.conviction .phone .bubble.out{background:#166534;color:#ffffff;margin-left:auto;border-bottom-right-radius:5px;font-weight:600}
+.phone .bubble .tag{display:block;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin-bottom:5px}
+.phone .bubble.in .tag{color:#c2410c}
+.phone .bubble.out .tag{color:#bbf7d0}
+.conviction .phone .saved{display:none;text-align:center;font-weight:800;color:#052e16;background:#86efac;border-radius:12px;
+  padding:12px;margin:14px 0 0;font-size:1.02rem}
+.conviction .phone .saved.show{display:block}
 .sim-controls{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
 .ringing{animation:pulse 1s ease-in-out infinite}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
@@ -197,8 +214,8 @@ footer a{color:#dbe4ee}footer strong{color:#fff}
   -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
 .sticky-cta .btn{width:100%;padding:12px 10px}
 /* Assistant widget */
-.assistant-fab{position:fixed;right:16px;bottom:92px;z-index:46;min-height:56px;padding:14px 22px;border-radius:999px;
-  background:var(--navy);color:#fff;font:inherit;font-weight:800;font-size:1rem;cursor:pointer;
+.assistant-fab{position:fixed;right:12px;bottom:88px;z-index:46;min-height:50px;padding:12px 17px;font-size:.94rem;border-radius:999px;
+  background:var(--navy);color:#fff;font:inherit;font-weight:800;cursor:pointer;
   border:1px solid rgba(11,31,58,.4);box-shadow:0 12px 30px rgba(11,31,58,.28)}
 body.assistant-open{overflow:hidden}
 body.assistant-open .assistant-fab,body.assistant-open .sticky-cta{visibility:hidden;pointer-events:none}
@@ -268,7 +285,7 @@ body.assistant-open .assistant-fab,body.assistant-open .sticky-cta{visibility:hi
   .form-grid{grid-template-columns:1fr 1fr}
   .form-grid .full{grid-column:1/-1}
   .foot{grid-template-columns:2fr 1fr 1fr}
-  .sim{grid-template-columns:1fr 330px}
+  .sim{grid-template-columns:1fr 350px;padding-bottom:0}
   .calc-grid{grid-template-columns:repeat(3,1fr)}
   .out-grid{grid-template-columns:1fr 1fr}
   .dial-wrap{grid-template-columns:300px 1fr}
@@ -387,23 +404,33 @@ footer :focus-visible{outline-color:#fdba74}
         <p>It does not replace the person answering your phone. It covers what they can't: after hours, weekends, and overflow. The customer gets a text within seconds. The conversation stays alive. The job stays yours to win.</p>
         <div class="sim">
           <div>
-            <p><strong>Watch it work for your trade.</strong> Press the button. The call rings out — then the text lands, the customer answers, and the job is saved.</p>
+            <p><strong>Watch it work for your trade.</strong> One missed call, step by step — from the ring to a booked job.</p>
+            <ol class="sim-steps" id="sim-steps">
+              <li data-step="1"><span class="sn">1</span><span><strong>2:14 PM — Call rings.</strong> Your crew is out on a job.</span></li>
+              <li data-step="2"><span class="sn">2</span><span><strong>2:14 PM — Call missed.</strong> Nobody could answer.</span></li>
+              <li data-step="3"><span class="sn">3</span><span><strong>Seconds later — Text-back sent</strong> automatically.</span></li>
+              <li data-step="4"><span class="sn">4</span><span><strong>2:15 PM — Customer replies</strong> instead of calling a competitor.</span></li>
+              <li data-step="5"><span class="sn">5</span><span><strong>2:15 PM — Your company responds</strong> and offers a time.</span></li>
+              <li data-step="6"><span class="sn">6</span><span><strong>2:16 PM — Booking confirmed.</strong> Job saved.</span></li>
+            </ol>
             <div class="sim-controls">
               <button class="btn" id="sim-run" type="button">Simulate a missed call</button>
-              <button class="btn ghost" id="sim-replay" type="button" hidden>Replay</button>
+              <button class="btn ghost" id="sim-replay" type="button">Replay</button>
             </div>
           </div>
-          <div class="phone" role="img" aria-label="Phone simulation: an unanswered call triggers an automatic text back, the customer replies, and the job is saved.">
+          <div class="phone" role="img" aria-label="Phone simulation: at 2:14 PM a call rings and is missed, seconds later an automatic text back is sent, the customer replies at 2:15, the company responds, and at 2:16 the booking is confirmed and the job is saved.">
             <div class="notch" aria-hidden="true"></div>
-            <p class="who">Incoming call</p>
+            <p class="who">Incoming call · 2:14 PM</p>
             <p class="caller" id="sim-caller">New customer</p>
-            <p class="state" id="sim-state" aria-live="polite">Ready when you are.</p>
+            <p class="state" id="sim-state" aria-live="polite">Ready when you are. Press Simulate.</p>
+            <p class="callbar" id="sim-missed">Missed call · 2:14 PM — crew out on a job</p>
             <div aria-hidden="true">
-              <p class="bubble in" id="sim-b1">Hi, this is your company — sorry we missed your call. What can we help with?</p>
-              <p class="bubble out" id="sim-b2">My AC just quit. Can someone come today?</p>
-              <p class="bubble in" id="sim-b3">We can. A tech can be there this afternoon — what is the address?</p>
+              <p class="bubble in" id="sim-b1"><span class="tag">Your company · Text-back · 2:14 PM</span>Hi, this is your company — sorry we missed your call. What can we help with?</p>
+              <p class="bubble out" id="sim-b2"><span class="tag">Customer · 2:15 PM</span><span id="sim-b2-text">My AC just quit. Can someone come today?</span></p>
+              <p class="bubble in" id="sim-b3"><span class="tag">Your company · 2:15 PM</span><span id="sim-b3-text">We can. A tech can be there this afternoon — what is the address?</span></p>
+              <p class="bubble in" id="sim-b4"><span class="tag">Your company · Booking confirmed · 2:16 PM</span><span id="sim-b4-text">You are booked for this afternoon. We will text you when the tech is on the way.</span></p>
             </div>
-            <p class="saved" id="sim-saved">Job saved — conversation kept.</p>
+            <p class="saved" id="sim-saved">✓ Job saved — booked at 2:16 PM</p>
           </div>
         </div>
       </div>
@@ -519,7 +546,7 @@ footer :focus-visible{outline-color:#fdba74}
       <h2 id="trust-h">Clear terms, in writing</h2>
       <p class="sub">Owners tell us the same stories about marketing vendors: locked contracts, accounts held hostage, reports nobody can read. Our terms are the opposite.</p>
       <ul class="checks">
-        <li class="glass reveal"><strong>No contract</strong><span>Monthly support is month-to-month. Cancel anytime — no term, no auto-renew trap.</span></li>
+        <li class="glass reveal"><strong>No long-term contract</strong><span>Monthly support is month-to-month. Cancel anytime — no term, no auto-renew trap.</span></li>
         <li class="glass reveal"><strong>Your number, your account, your data</strong><span>Your Google profile, phone number, and accounts stay in your name. If you leave, everything leaves with you.</span></li>
         <li class="glass reveal"><strong>Pay after the walkthrough</strong><span>The audit is paid only after we walk through the findings, and credited in full toward the fixes.</span></li>
         <li class="glass reveal"><strong>No dashboard to learn</strong><span>We run the system. You get the texts, the bookings, and a scoreboard you can read in a minute. About 15 minutes to start.</span></li>
@@ -677,48 +704,56 @@ footer :focus-visible{outline-color:#fdba74}
       leak: 'It is 98 degrees. A homeowner calls while your techs are on roofs and in attics. Nobody answers, no text comes back, and they call the next HVAC company on Google. That install was yours to lose.',
       customer: 'My AC just quit. Can someone come today?',
       reply: 'We can. A tech can be there this afternoon — what is the address?',
+      booked: 'You are booked for this afternoon. We will text you when the tech is on the way.',
       jobValue: 450 },
     plumbing: { label: 'Plumbing', form: 'Plumbing',
       headline: 'Plumbing companies: get found, trusted, and booked.',
       leak: 'A pipe bursts at 7 p.m. The homeowner calls, your crew is under a house, nobody answers, no text comes back. They call the next plumber — and the emergency job is gone.',
       customer: 'Water is coming through my ceiling. Can you come now?',
       reply: 'We can. Shut off the main if you can — what is the address?',
+      booked: 'You are booked for today. We will text you when the plumber is on the way.',
       jobValue: 450 },
     roofing: { label: 'Roofing', form: 'Roofing',
       headline: 'Roofing companies: get found, trusted, and booked.',
       leak: 'After a storm, a homeowner calls three roofers. Two never answer and never text back. The third replies in seconds and books the inspection. Guess who gets the roof.',
       customer: 'Storm took shingles off last night. Can you look this week?',
       reply: 'We can inspect this week. What is the address and a good time?',
+      booked: 'Your inspection is booked. We will text you a confirmation and a reminder.',
       jobValue: 2500 },
     electrical: { label: 'Electrical', form: 'Electrical',
       headline: 'Electrical contractors: get found, trusted, and booked.',
       leak: 'Half a house goes dark. The owner calls while your electricians are on a panel job. No answer, no text back — so they call the next electrician in search.',
       customer: 'Half my house lost power. Can someone check it today?',
       reply: 'We can. A tech can swing by today — what is the address?',
+      booked: 'You are booked for today. We will text you when the electrician is on the way.',
       jobValue: 750 },
     garage: { label: 'Garage door', form: 'Garage door',
       headline: 'Garage door companies: get found, trusted, and booked.',
       leak: 'A spring snaps and the car is trapped. The owner calls from the driveway, nobody answers, no text comes back. The next garage door company gets the repair.',
       customer: 'My garage door will not open and my car is stuck inside.',
       reply: 'We can get you out today. What is the address?',
+      booked: 'You are booked for today. We will text you when the tech is on the way.',
       jobValue: 400 },
     restoration: { label: 'Restoration', form: 'Water damage restoration',
       headline: 'Restoration companies: first answer wins the job.',
       leak: 'Water damage does not wait. The first company to respond gets the job — an unanswered call with no text back hands it to whoever answers next.',
       customer: 'My water heater flooded the laundry room. Help?',
       reply: 'We are on it. A crew can head your way — what is the address?',
+      booked: 'A crew is booked to head your way. We will text you updates until they arrive.',
       jobValue: 1500 },
     dental: { label: 'Dental', form: 'Dental',
       headline: 'Dental practices: get found, trusted, and booked.',
       leak: 'A patient in pain calls at lunch, the front desk is with a patient, and no text comes back. They book with the next practice that answers.',
       customer: 'I have a bad toothache. Do you have anything today?',
       reply: 'Sorry you are hurting. We can see you today — what is your name?',
+      booked: 'Your appointment is booked for today. We will text you a confirmation.',
       jobValue: 300 },
     auto: { label: 'Auto repair', form: 'Auto repair',
       headline: 'Auto repair shops: get found, trusted, and booked.',
       leak: 'A driver with a warning light calls while your techs are under cars. No answer, no text back — they drive to the next shop in search.',
       customer: 'My check-engine light is on. Can you look at it this week?',
       reply: 'We can. We have openings this week — what do you drive?',
+      booked: 'You are booked in this week. We will text you a confirmation and a reminder.',
       jobValue: 500 }
   };
   var currentTrade = 'hvac';
@@ -742,14 +777,15 @@ footer :focus-visible{outline-color:#fdba74}
     });
     document.getElementById('hero-h').textContent = t.headline;
     document.getElementById('leak-example').textContent = t.leak;
-    document.getElementById('sim-b2').textContent = t.customer;
-    document.getElementById('sim-b3').textContent = t.reply;
+    document.getElementById('sim-b2-text').textContent = t.customer;
+    document.getElementById('sim-b3-text').textContent = t.reply;
+    document.getElementById('sim-b4-text').textContent = t.booked;
     var formTrade = document.getElementById('f-trade');
     if (formTrade) formTrade.value = t.form;
     var val = document.getElementById('c-value');
     if (val) { val.value = t.jobValue; calc(); }
     simReset();
-    document.getElementById('sim-state').textContent = 'Ready when you are.';
+    document.getElementById('sim-state').textContent = 'Ready when you are. Press Simulate.';
   }
 
   /* ---------- Scroll reveal ---------- */
@@ -790,37 +826,77 @@ footer :focus-visible{outline-color:#fdba74}
   /* ---------- Simulator ---------- */
   var simState = document.getElementById('sim-state');
   var simCaller = document.getElementById('sim-caller');
-  var bubbles = ['sim-b1', 'sim-b2', 'sim-b3'].map(function (id) { return document.getElementById(id); });
+  var simMissed = document.getElementById('sim-missed');
+  var bubbles = ['sim-b1', 'sim-b2', 'sim-b3', 'sim-b4'].map(function (id) { return document.getElementById(id); });
+  var simSteps = Array.prototype.slice.call(document.querySelectorAll('#sim-steps li'));
   var saved = document.getElementById('sim-saved');
   var runBtn = document.getElementById('sim-run');
   var replayBtn = document.getElementById('sim-replay');
   var timers = [];
+  function setStep(n) {
+    simSteps.forEach(function (li, i) {
+      li.classList.toggle('active', i + 1 === n);
+      li.classList.toggle('done', i + 1 < n);
+    });
+  }
   function simReset() {
     timers.forEach(clearTimeout); timers = [];
     bubbles.forEach(function (b) { b.classList.remove('show'); });
     saved.classList.remove('show');
+    simMissed.classList.remove('show');
     simCaller.classList.remove('ringing');
+    setStep(0);
     if (runBtn) runBtn.disabled = false;
   }
   function simRun() {
     simReset(); runBtn.disabled = true;
-    var t = reduced ? [0, 0, 0, 0, 0] : [0, 2200, 3100, 4600, 6100];
-    simState.textContent = 'Ringing… crew is out on a job.';
+    var t = reduced ? [0, 0, 0, 0, 0, 0, 0] : [0, 1800, 3000, 4600, 6200, 7800, 9000];
+    setStep(1);
+    simState.textContent = 'Step 1 of 6 — 2:14 PM: the phone rings. Your crew is out on a job.';
     simCaller.classList.add('ringing');
     timers.push(setTimeout(function () {
+      setStep(2);
       simCaller.classList.remove('ringing');
-      simState.textContent = 'Call unanswered. Text-back fires within seconds:';
-      bubbles[0].classList.add('show');
+      simMissed.classList.add('show');
+      simState.textContent = 'Step 2 of 6 — 2:14 PM: call missed. Without text-back, this job is gone.';
     }, t[1]));
-    timers.push(setTimeout(function () { bubbles[1].classList.add('show'); }, t[2]));
-    timers.push(setTimeout(function () { bubbles[2].classList.add('show'); }, t[3]));
     timers.push(setTimeout(function () {
-      simState.textContent = 'Conversation kept. The job stays yours to win.';
-      saved.classList.add('show'); runBtn.disabled = false; replayBtn.hidden = false;
+      setStep(3);
+      simState.textContent = 'Step 3 of 6 — seconds later: text-back sent automatically.';
+      bubbles[0].classList.add('show');
+    }, t[2]));
+    timers.push(setTimeout(function () {
+      setStep(4);
+      simState.textContent = 'Step 4 of 6 — 2:15 PM: the customer replies to your text.';
+      bubbles[1].classList.add('show');
+    }, t[3]));
+    timers.push(setTimeout(function () {
+      setStep(5);
+      simState.textContent = 'Step 5 of 6 — 2:15 PM: your company responds and offers a time.';
+      bubbles[2].classList.add('show');
     }, t[4]));
+    timers.push(setTimeout(function () {
+      setStep(6);
+      simState.textContent = 'Step 6 of 6 — 2:16 PM: booking confirmed.';
+      bubbles[3].classList.add('show');
+    }, t[5]));
+    timers.push(setTimeout(function () {
+      simState.textContent = 'Done — a missed call became a booked job in about two minutes.';
+      saved.classList.add('show'); runBtn.disabled = false;
+      simSteps.forEach(function (li) { li.classList.remove('active'); li.classList.add('done'); });
+    }, t[6]));
   }
   runBtn.addEventListener('click', simRun);
   replayBtn.addEventListener('click', simRun);
+  /* Autoplay once when the simulator scrolls into view */
+  if ('IntersectionObserver' in window && !reduced) {
+    var simIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { simIO.disconnect(); simRun(); }
+      });
+    }, { threshold: 0.35 });
+    simIO.observe(document.querySelector('.phone'));
+  }
 
   /* ---------- Calculator (sliders) ---------- */
   var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
